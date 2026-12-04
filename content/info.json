@@ -2,14 +2,14 @@
   "shipping": {
     "show": true,
     "text": "",
-    "title": "Entrega grátis Brasil nos pedidos a partir de R$ 499,90"
+    "title": "Frete Grátis Brasil a partir de 299"
   },
   "installments": {
     "show": true,
     "text": "Parcele em até 6x sem juros"
   },
   "exchange": {
-    "show": false,
+    "show": true,
     "text": "",
     "title": "Devolução e troca em até 7 dias após o recebimento"
   },
