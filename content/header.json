@@ -11,8 +11,8 @@
   },
   "menu_all_departments": true,
   "marketing_stripe": {
-    "text": "Frete Grátis | Recife - 99 | Nordeste - 199 | Brasil - 299",
-    "link": "",
+    "text": "Grande Recife: SEDEX grátis a partir de R$ 99",
+    "link": "/#mw-frete",
     "background": "#000000",
     "color": "#ffffff"
   },
