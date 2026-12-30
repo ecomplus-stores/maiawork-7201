@@ -1,0 +1,37 @@
+{
+  "icons": [
+    {
+      "src": "/icon_512x512.0f8cc41e955720132d6caf7535442ea9.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon_384x384.2558ea575c0ee3e6320e2607fbb2330b.png",
+      "sizes": "384x384",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon_192x192.7151abe2dd1376cea81008c93af205f0.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon_128x128.50f6f242058da9e4cc3fa546d1d1b2ce.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon_96x96.432ec9a0675974143458cd30592fb426.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    }
+  ],
+  "name": "MW Scrubs e Jalecos por Maia Work",
+  "short_name": "MW Scrubs",
+  "orientation": "portrait",
+  "display": "standalone",
+  "start_url": ".",
+  "description": "Da Maia Work Confecções surge a MW Scrubs e Jalecos.\nCom a mesma qualidade para oferecer Scrubs, Jalecos e Acessórios para nossos clientes,\nAgora com mais novidades. Aguardem! ",
+  "background_color": "#ffffff",
+  "theme_color": "#000000"
+}
